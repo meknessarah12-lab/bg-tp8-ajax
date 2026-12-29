@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <title>Gestion Persons</title>
+    <link rel="stylesheet" href="{{url_for('static', filename='style.css')}}">
+</head>
+<body>
+    <!-- Formulaire d'ajout -->
+    <div id="form_container">
+        <label>Nom:</label> <input type="text" id="form_nom">
+        <label>Prenom:</label> <input type="text" id="form_prenom">
+        <label>Points:</label> <input type="number" step="any" id="form_points">
+        <button class="btn-add" onclick="doNewData()">Ajouter</button>
+        <button class="btn-actualiser" onclick="actualiser()">Actualiser</button>
+    </div>
+    <!-- Le corps du tableau est rempli par JavaScript -->
+    <table border="1">
+        <tr>
+            <th class="col_number">N°</th>
+            <th class="col_text">Nom</th>
+            <th class="col_text">Prénom</th>
+            <th class="col_number">Points</th>
+            <th class="col_chkbox">Select</th>
+        </tr>
+    </table>
+    <!-- Le résumé -->
+    <p id="resume">0 ligne(s) - Total point(s)= 0</p>
+    <script src="{{url_for('static', filename='script.js')}}"></script>
+</body>
+</html>

@@ -1,0 +1,17 @@
+
+body { font-family: Arial, sans-serif; margin: 20px; }
+table { width: 100%; border-collapse: collapse; margin-top: 10px; }
+th { background: #0a7ab8; color: white; }
+th, td { padding: 8px; border-color: #ddd; }
+/* Largeur des colonnes */
+.col_number { text-align: center; width: 10%; }
+.col_text { width: 30%; }
+.col_chkbox { text-align: center; width: 5%; }
+.col_edit { text-align: center; width: 10%; }
+/* Les boutons */
+button { height: 32px; cursor: pointer; border: 0; font-weight: bold; }
+.btn-add { background: green; color: white; }
+.btn-actualiser { background: black; color: white; }
+.btn-del { background: red; color: white; }
+.btn-console { background: darkgoldenrod; color: white; }
+#container_btn { text-align: right; }
